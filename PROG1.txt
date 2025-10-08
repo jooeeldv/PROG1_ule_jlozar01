@@ -1,0 +1,10 @@
+Casa: https://dle.rae.es/casa
+Perro: https://dle.rae.es/perro
+Libro: https://dle.rae.es/libro
+Agua: https://dle.rae.es/agua
+Sol: https://dle.rae.es/sol
+Amor: https://dle.rae.es/amor
+Trabajo: https://dle.rae.es/trabajo
+Ciudad: https://dle.rae.es/ciudad
+Felicidad: https://dle.rae.es/felicidad
+Aprender: https://dle.rae.es/aprender
